@@ -1,0 +1,7 @@
+{
+  "name": "LenoVoz AI",
+  "description": "Una plataforma de comunicación avanzada basada en voz con salas públicas y mensajería privada, potenciada por Gemini para transcripciones y resúmenes inteligentes.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
